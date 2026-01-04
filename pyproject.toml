@@ -1,0 +1,6 @@
+[project]
+name = "ivwcore"
+version = "0.2.0"
+description = "iv w core"
+requires-python = ">=3.12"
+dependencies = []
